@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Imad Baraja — Visual Storytelling</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="hero">
+  <h1 class="reveal">Cinematography<br>Editing<br>Color</h1>
+</section>
+
+<section class="works">
+  <div class="grid">
+
+    <div class="card" data-project="project1">
+      <video src="assets/videos/project1.mp4" muted loop></video>
+      <span>Atmospheric Study</span>
+    </div>
+
+    <div class="card" data-project="project2">
+      <video src="assets/videos/project2.mp4" muted loop></video>
+      <span>Visual Experiment</span>
+    </div>
+
+  </div>
+</section>
+
+<div class="overlay">
+  <div class="overlay-content">
+    <video controls></video>
+    <button class="close">Close</button>
+  </div>
+</div>
+
+<div class="grain"></div>
+
+<audio id="hover-sound" src="assets/audio/film.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
